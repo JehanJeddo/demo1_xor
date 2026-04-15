@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/User
+vdemo1_xor
+Z0 !s110 1776241856
+!i10b 1
+!s100 iV?FE2`?52ZSmecGFBDOa3
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IF1kfZGN?>A=^nFOXY16[42
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/FPGA_demo/T09/demo1_xor
+w1776241325
+8C:/FPGA_demo/T09/demo1_xor/xor_gate.v
+FC:/FPGA_demo/T09/demo1_xor/xor_gate.v
+!i122 9
+L0 13 18
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1776241856.000000
+!s107 C:/FPGA_demo/T09/demo1_xor/xor_gate.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_demo/T09/demo1_xor/xor_gate.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vtestbench
+R0
+!i10b 1
+!s100 7LBaV;O3C1`2=OLB@ej_00
+R1
+IJH=b56^8g@26F^6g2<HKA3
+R2
+R3
+w1776241797
+8C:/FPGA_demo/T09/demo1_xor/testbench.v
+FC:/FPGA_demo/T09/demo1_xor/testbench.v
+!i122 8
+L0 2 23
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/FPGA_demo/T09/demo1_xor/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_demo/T09/demo1_xor/testbench.v|
+!i113 1
+R6
+R7
